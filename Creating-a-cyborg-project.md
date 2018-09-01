@@ -11,14 +11,14 @@ dependencies {
     compile fileTree(dir: "libs", include: ['*.jar'])
 }
 ```
-* Add your own cyborg robot class (RobotCB in this project). I do this by making the delibate mistakes of simply typing
+* Add your own cyborg robot class (RobotCB in this project). I do this by making the deliberate mistakes of simply typing
 ```java
 package frc.robot;
 
 public class RobotCB extends Cyborg {
 }
 ```
-And then using the "yellow light bulb" (twice) to do the rest. 
+And then using the "yellow light bulb" (twice) to do the rest (add the import, add the unimplemented methods). 
 ```java
 package frc.robot;
 
