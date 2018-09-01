@@ -11,16 +11,18 @@ dependencies {
     compile fileTree(dir: "libs", include: ['*.jar'])
 }
 ```
-* Add your own cyborg robot class (RobotCB in this project). I do this by making the deliberate mistakes of simply typing
+* Add your own cyborg robot class (RobotCB in this project). I generally do this within a folder/package and in this project I've used "powerup". I also like the idea of prefixing all of the class names of the competition specific code with something (SW for Steamworks, SH for Stronghold, etc.) This approach allows for the creation of alternate robots/implementations in the same project. To switch the implementation/robot simply change the class Robot extends. 
+
+I do this by making the deliberate mistakes of simply typing
 ```java
-package frc.robot;
+package frc.robot.powerup;
 
 public class RobotCB extends Cyborg {
 }
 ```
 And then using the "yellow light bulb" (twice) to do the rest (add the import, add the unimplemented methods). 
 ```java
-package frc.robot;
+package frc.robot.powerup;
 
 import org.montclairrobotics.cyborg.Cyborg;
 
