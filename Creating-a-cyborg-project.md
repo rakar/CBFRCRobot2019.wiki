@@ -8,7 +8,7 @@ dependencies {
     compile wpilib()
     compile ctre()
     compile navx()
-    compile fileTree(dir: "libs", include: ['*.jar'])
+    compile fileTree(dir: 'libs', include: ['*.jar'])
 }
 ```
 * Add your own cyborg robot class (RobotCB in this project). I generally do this within a folder/package and in this project I've used "powerup". Make the deliberate mistakes of simply typing
