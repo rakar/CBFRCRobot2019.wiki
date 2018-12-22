@@ -1,5 +1,5 @@
 In order to create a cyborg project I start by using the standard WPILib tools to create a Java Iterative Robot project. Then to add cyborg to the default iterative project there are several steps: 
-* Create a libs folder in the root of the project and copy the cyborg .jar file into it. 
+* Create a libs folder in the root of the project and copy the cyborg .jar file into it. Cyborg .jar files can be found on the [releases](https://github.com/rakar/cyborg/releases) page. 
 * Edit Gradle build and edit the dependencies section adding the last line (referencing libs and *.jar):
 ```
 // Defining my dependencies. In this case, WPILib (+ friends), CTRE Toolsuite (Talon SRX)
