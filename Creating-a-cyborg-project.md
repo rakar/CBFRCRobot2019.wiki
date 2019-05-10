@@ -1,4 +1,4 @@
-In order to create a cyborg project I start by using the standard WPILib tools to create a Java Iterative Robot project. Then to add cyborg to the default iterative project there are several steps: 
+In order to create a cyborg project I start by using the standard WPILib tools to create a Java Timed Robot project. Then to add cyborg to the default project there are several steps: 
 * Create a libs folder in the root of the project and copy the cyborg .jar file into it. Cyborg .jar files can be found on the [releases](https://github.com/rakar/cyborg/releases) page. 
 * Edit Gradle build and edit the dependencies section adding the last line (referencing libs and *.jar):
 ```
@@ -18,7 +18,7 @@ package frc.robot.powerup;
 public class RobotCB extends Cyborg {
 }
 ```
-And then using the "yellow light bulb" (twice) to add the import, add the unimplemented methods. 
+And then using the "yellow light bulb" (twice) to add the import, add the unimplemented methods. (If you get an error such as "Unbound classpath container: 'JRE System Library [JavaSE-11]' in project" use the command "WPILIB: Set VS Code Java Home to FRC Home".)
 ```java
 package frc.robot.powerup;
 
