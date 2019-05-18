@@ -58,4 +58,10 @@ package frc.robot;
 public class Robot extends RobotCB {
 }
 ```
+* Create the following folders under your RobotCB class...
+1. behaviors
+2. controllers
+3. data
+4. mappers
+
 Now you should build the project to see that all is right with the world. 
