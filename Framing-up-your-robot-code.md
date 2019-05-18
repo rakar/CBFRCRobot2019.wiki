@@ -39,9 +39,9 @@ Next you will need to define CBDeviceID objects for all of the active robot devi
 ```
 The last standard set of class level definitions is to define a few special data classes. The first two data classes are used as interfaces between sections of the cyborg code. The first, derived from CBRequestData, is the boarder between the Mappers that collect data from input devices and sensors, and the behaviors that decide what the robot should do. The second, derived from CBControlData, is the boarder between those behaviors and the controllers that drive the hardware. The last data class, derived from CBLogicData, is used to house data used by the behaviors. You will need to create custom classes but can start with the cyborg classes:
 ```java
-        public static CBRequestData requestData;
-        public static CBControlData controlData;
-        public static CBLogicData logicData;
+        public static RequestData requestData;
+        public static ControlData controlData;
+        public static LogicData logicData;
 ```
 
 cyborgInit() will need to perform a number of standard functions in order to operate. Instead of adding all of that code inside of cyborgInit() itself, it is cleaner to organized the basic functions into other methods. Regardless of the robot you are implementing the structure of this call can be largely the same. 
